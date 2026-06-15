@@ -9,6 +9,11 @@
 */
 
 // Start coding here
+function organizeSeat(guestList, startSeatNo, numberOfGuest) {
+  const start = Number(startSeatNo);
+  const count = Number(numberOfGuest);
+  return guestList.toSpliced(start, count);
+}
 
 const guestList = [
   "John",
@@ -19,5 +24,4 @@ const guestList = [
   "Sophia",
   "Daniel",
 ];
-
 console.log(organizeSeat(guestList, 0, 2)); // [ 'Michael', 'Emma', 'David', 'Sophia', 'Daniel' ]
